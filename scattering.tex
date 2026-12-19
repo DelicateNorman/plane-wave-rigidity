@@ -1,0 +1,61 @@
+\clearpage
+\section{The physical consequence}\label{physical}
+
+Use the scalar model of \cite[pp.~1--4]{HV} in $\R^d$, $d\ge2$. Fix
+$k>0$, a real unit vector $\eta$, $c=k\eta$, and $V=e^{\ii c\cdot x}$.
+For constants $a,q>0$, $(a,q)\ne(1,1)$, set
+\[
+ A=1+(a-1)\1_D,\qquad Q=1+(q-1)\1_D,\qquad
+ \kappa=k\sqrt{q/a}.
+\]
+The total field $U\in H^1_{\rm loc}$ satisfies in distributions
+\begin{equation}\label{trans}
+ \nabla\cdot(A\nabla U)+k^2 Q U=0.
+\end{equation}
+
+\begin{thm}\label{scatter}
+If $|\vac|=0$, no solution of \eqref{trans} equals $V$ on $\ext$.
+In particular, every incident plane wave scatters from every nonempty
+bounded Lipschitz inclusion with connected open exterior.
+\end{thm}
+
+\begin{proof}
+Suppose $W=U-V=0$ on $\ext$. Then $W\in H^1$ is compactly supported.
+To handle even a positive-volume boundary, observe that $e^{kt}U(x)$
+is a weak solution in $\R^{d+1}$ of the homogeneous divergence equation
+with coefficient matrix $\operatorname{diag}(A I_d,Q)$, by \eqref{trans}.
+The matrix is real, bounded and uniformly positive definite. Local
+De Giorgi--Nash continuity \cite[(1.1)--(1.3)]{GN} applied to the real
+and imaginary parts gives a continuous representative for $U$ (one may
+average the continuous lift against a smooth weight in $t$ normalized
+against $e^{kt}$). Hence $W=0$ on $\overline{\ext}$ and thus a.e.\ off
+$D$ by $|\vac|=0$. When the exterior is connected and $\partial D$ is
+null this conclusion is immediate without the regularity theorem.
+
+Given this support, test the difference between \eqref{trans} and
+the background equation for $V$ against $\phi=e^{\ii\zeta\cdot x}$,
+$\zeta\in\R^d$, $|\zeta|=\kappa$, with a smooth cutoff equal to one
+near the supports of the differences. Use bilinear testing. The terms
+in $W$ cancel:
+\[
+ \int_{\R^d} (a\nabla W\cdot\nabla\phi-k^2 q W\phi)\dd x
+ =-\int_{\R^d} W(a\Delta\phi+k^2 q\phi)\dd x=0,
+\]
+where the weak derivatives vanish off $D$ a.e. The remaining terms give
+\begin{equation}\label{affine}
+ \big[(1-a)c\cdot\zeta+k^2(1-q)\big] F_D(c+\zeta)=0.
+\end{equation}
+The bracket is a nonzero constant or a nonconstant affine function.
+Its nonzero set is dense on this sphere since $d\ge2$ and $c\ne0$.
+Continuity gives \eqref{sphere}, contradicting Theorem~\ref{main}.
+\end{proof}
+
+\paragraph{Scope.}
+This excludes an identically zero scattered field in the unbounded exterior;
+it needs no radiation hypothesis to exclude such a field. The statement
+does not assert a uniform lower bound for scattering strength. It deals
+with one travelling wave, not a Herglotz superposition. For $a=1$ there
+is also a direct version: $W=0$ a.e.\ off $D$ is impossible regardless
+of geometry. Indeed $\gamma=k^2(q-1)\ne0$ and
+$(\Delta+\kappa^2)W=-\gamma V\1_D$ in that case. Thus $-V^{-1}W/\gamma$
+lies in $H^2$ by the equation and would violate Corollary~\ref{source}.

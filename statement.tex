@@ -1,0 +1,62 @@
+\thispagestyle{plain}
+\noindent{\sffamily\small\color{sea} INVERSE SCATTERING \quad / \quad FOURIER ANALYSIS \quad / \quad 19 DECEMBER 2026}\par
+\medskip
+{\raggedright\noindent\LARGE\bfseries\color{ink}
+A plane wave always scatters from a homogeneous inclusion with connected exterior and Lipschitz boundary\par}
+\medskip
+\noindent Xinglang Zhang (Independent Researcher) \quad and \quad Zhiqing Cui (HKUST)\\
+{\small Equal contributions (50\% each), including supervision and computing resources.}
+\bigskip
+
+\noindent\textbf{Abstract.}
+We prove the single-plane-wave assertion for the scalar transmission problem
+with arbitrary positive constant material parameters distinct as a pair
+from the background, in every dimension $d\ge2$. The key is a second-order
+multiplier: symmetrizing a rotation with a transverse derivative gives
+a signed commutator after removing the incident phase. No shape estimate,
+boundary differentiability or free-boundary regularity enters the Fourier
+obstruction. We quantify the volume it forces outside the material but
+inaccessible from the exterior, and construct a planar example where this
+volume is carried entirely by the boundary.
+
+\section{Which exterior matters?}
+Let $D\subset\R^d$ be bounded, nonempty and open, $d\ge2$. Let $\ext$
+be the unbounded component of $\R^d\setminus\overline D$. Put
+\[
+ \hull=\R^d\setminus\overline{\ext},\qquad
+ \vac=\hull\setminus D,\qquad
+ F_D(z)=\int_D e^{\ii x\cdot z}\dd x .
+\]
+Thus $D\subset\hull$ and $\vac$ includes any bounded open holes, but
+excludes all points approached through $\ext$. Volume means Lebesgue measure.
+
+\begin{thm}\label{main}
+Let $c\in\R^d\setminus\{0\}$ and $\kappa>0$. If
+\begin{equation}\label{sphere}
+ F_D(c+\kappa\theta)=0\qquad(\theta\in S^{d-1}),
+\end{equation}
+then $|c|<\kappa$ and $|\vac|>0$. An explicit lower bound is given in
+Proposition~\ref{bound}.
+\end{thm}
+
+In particular, if the open exterior $\R^d\setminus\overline D$ is connected
+then $\hull=\Int\overline D$. Either $D=\Int\overline D$ or $|\partial D|=0$
+then suffices to rule out \eqref{sphere}. This includes planar Jordan
+domains even with positive-area boundary, by the Jordan curve theorem.
+Vanishing on a relatively open patch suffices for \eqref{sphere} by
+real analyticity and connectedness. In particular the result applies to
+the complex circle of Hovsepyan and Vogelius \cite[(2.1)]{HV}.
+
+The domain class in \cite{Yu} is broader. Simple connectivity alone in
+the plane allows \eqref{sphere} \cite{ZC}. We give the scattering deduction
+in Section~\ref{physical} and separate the two geometric conditions in
+Sections~\ref{comb}--\ref{topology}.
+
+\paragraph{Mechanism.} A zero sphere gives an auxiliary Helmholtz field
+with source $e^{\ii c\cdot x}\1_D$ that vanishes in $\ext$. Remove this
+phase: the new source is exactly one on the material, and the new operator
+has a constant drift. A rotation detects the drift. Pairing with a
+symmetric second derivative then measures strictly positive transverse
+energy (up to sign), whereas the integral of that derivative over all
+space is zero. The two facts can coexist only if some of the integral
+comes from outside $D$, away from $\overline{\ext}$.

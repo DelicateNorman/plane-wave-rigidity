@@ -1,0 +1,50 @@
+\clearpage
+\section{A connected exterior alone does not suffice}\label{comb}
+
+\begin{thm}\label{counter}
+In the plane, for every $0<|c|<\kappa$, there is a bounded simply connected
+open $D$, dense in a disk and contained in it, with $F_D(z)=0$ for all
+$z\in\C^2$ satisfying $(z-c)\cdot(z-c)=\kappa^2$ (bilinear product).
+Thus the open exterior is connected. Here $\vac$ lies entirely in
+$\partial D$ and has positive area.
+\end{thm}
+
+We use the density and transfer lemmas of our earlier construction
+\cite[pp.~2--5]{ZC}, with different cell geometry. We give their precise
+inputs and explain the replacement. Rotate $c$ to $pe_1$. Work in the unit
+disk $\B$ at frequencies
+\[
+ R_*=\frac{16\kappa^2}{(\kappa^2-p^2)^{3/2}},\qquad
+ P=R_*p,\qquad K=R_*\kappa,\qquad A=K^2-P^2 .
+\]
+The real operator $\LL=(\Delta+A)^2+4P^2\partial_{11}$ has a symbol
+vanishing on both complex circles centered at $\pm Pe_1$ with radius $K$.
+By \cite[Eq.~(3)]{ZC} a positive multiple $f_0$ of
+$\LL((1-|x|^2)_+^4)$ is supported in the closed disk and satisfies
+$\delta\le f_0\le1/2$ a.e.\ in $\B$ for some $\delta>0$. The positive part
+introduces no boundary terms through order four. Its transform vanishes
+on both circles.
+
+Set $r_j=1-2^{-j}$ for $j\ge0$. At step $j\ge1$, in the annulus
+$r_{j-1}<|x|<r_j$ partition into sufficiently small polar cells and replace
+$f_{j-1}$ by an indicator with the same integral on each cell. The change
+$g_j$ on this annulus, extended by zero, has modulus at most one.
+By \cite[Lemma~3]{ZC} there is a real correction $e_j$, supported strictly
+inside the next annulus, of sup norm at most $\delta/2$, so the transform
+of $g_j+e_j$ vanishes on both circles. Indeed that lemma cuts off a
+potential for $g_j$ across a separated collar; the resulting error is
+small by cell cancellation against a smooth kernel. It places no
+regularity assumption on the indicator. The required mesh size is chosen
+before assigning the indicator.
+
+Set $f_j=f_{j-1}+g_j+e_j$. Only the immediately preceding correction can
+affect the current annulus, so there $\delta/2\le f_{j-1}\le1-\delta/2$
+a.e., which also justifies the bound on $g_j$ inductively. The remaining
+task is to realize these exact masses by one dense simply connected
+domain, preserving all earlier choices.
+
+\par\medskip\noindent\includegraphics[width=\linewidth]{comb.pdf}\par
+{\small\noindent\textbf{Example of the local geometry.}
+Here $\tau=1/32$ is enlarged for visibility and $w_C=3/8$.
+These are finite stages of one cell construction; the proof uses its
+compact limit, with a different prescribed fraction in each cell as needed.\par}

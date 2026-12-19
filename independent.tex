@@ -1,0 +1,47 @@
+\clearpage
+\section{An independent proof in the smooth case}
+
+Here is a different check of the obstruction after solving the supported
+source equation. Assume $D$ smooth with connected exterior, and use
+$w,V,\gamma$ of Theorem~\ref{main}. In $D$, $v=V-\gamma w$ solves
+$(\Delta+\kappa^2)v=0$, with $v=V$ and $\nabla v=\ii cV$ on $\partial D$.
+Indeed the global $H^2$ traces of $w,\nabla w$ vanish from the exterior;
+the interior solution is smooth up to the boundary by Dirichlet regularity.
+We derive a contradiction for any such smooth Cauchy data when $p>0$,
+$\gamma>0$. All volume integrals in this section are over $D$.
+
+For any complex Helmholtz solution $h$ at frequency $\kappa$, the current
+$j=\operatorname{Im}(\bar h\nabla h)$ and stress
+\[
+ T_{ij}=2\operatorname{Re}(\partial_i\bar h\,\partial_jh)
+             +(\kappa^2|h|^2-|\nabla h|^2)\delta_{ij}
+\]
+are divergence free by differentiation. For $v$, integration by parts
+gives $\int|\nabla v|^2=\kappa^2\int|v|^2$ since
+$\bar v\partial_\nu v$ is imaginary. Use the divergence theorem on $x_i j$
+and $Tx$, with boundary values $j=c$ and $T=2cc^\top+\gamma I_d$:
+\[
+ \int j=mc,\qquad
+ 2\kappa^2\int|v|^2=\int\operatorname{tr}T=(2p^2+d\gamma)m .
+\]
+For $f_\ell=(\partial_\ell-\ii c_\ell)v$, this yields
+\begin{equation}\label{bulk}
+ \sum_\ell\int|f_\ell|^2
+  =(\kappa^2+p^2)\frac{2p^2+d\gamma}{2\kappa^2}m-2p^2m .
+\end{equation}
+
+On the other hand, each $f_\ell$ is a Helmholtz solution with zero
+Dirichlet data. The Hessian of $v-V$ on the inside annihilates every
+tangent vector by differentiation of its zero gradient trace. By symmetry
+and its trace $-\gamma V$ it is $-\gamma V\nu\otimes\nu$.
+Therefore $\partial_\nu f_\ell=-\gamma V\nu_\ell$.
+Apply the same stress computation to $f_\ell$. Now
+$T\nu=|\partial_\nu f_\ell|^2\nu$ at the boundary. Hence
+\[
+ 2\kappa^2\sum_\ell\int |f_\ell|^2
+   =\int_{\partial D}(x\cdot\nu)\gamma^2\dd S=d\gamma^2m .
+\]
+Subtracting this value from $2\kappa^2$ times \eqref{bulk} gives
+$2(d-1)p^2\gamma m>0$, an impossibility. Neither convexity nor a sign
+condition on $x\cdot\nu$ is used. This check does not justify differentiating
+traces for rough boundaries; Lemma~\ref{comm} avoids them entirely.

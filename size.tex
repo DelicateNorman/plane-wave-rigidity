@@ -1,0 +1,53 @@
+\clearpage
+\section{How much volume must be inaccessible?}
+
+\begin{prop}\label{bound}
+Under \eqref{sphere} take any ball of radius $R$ containing $D$,
+use its center as origin and $c=pe_1$. Set
+\[
+ m=|D|,\qquad I=\int_{\hull} x_2^2\dd x,\qquad
+ C_R=2R(1+\kappa R+4pR+p^2R/\kappa)+(2+p/\kappa)R .
+\]
+Then
+\begin{equation}\label{volume}
+ |\vac|\ \ge\ \frac{4p^2 m^3}{\gamma^4 I^2 C_R^2}.
+\end{equation}
+One may replace $I$ by the larger or equal $|B_R|R^2/(d+2)$.
+\end{prop}
+
+\begin{proof}
+Translation only multiplies $F_D$ by a phase. Use $w,u,g$ from
+Theorem~\ref{main}; their supports lie in the closed ball.
+By \eqref{im} and vanishing of weak derivatives a.e.\ on $\overline{\ext}$,
+\[
+  2p\norm{\partial_2u}^2=\operatorname{Im}\int_{\vac}Mu\dd x
+             \le |\vac|^{1/2}\norm{Mu}.
+\]
+Also $\gamma\int u=m$ by integrating $Lu=\1_D$. Integration by parts and
+Cauchy--Schwarz give $m/\gamma=|\int_{\hull}x_2\partial_2u|\le
+I^{1/2}\norm{\partial_2u}$. Here $I>0$ and $\hull\subset B_R$ up to
+the sphere, giving the ball comparison by polar integration.
+
+To bound $Mu$, put $X=x\cdot\nabla+(d-1)/2$. Integration by parts gives
+\[
+ 2\operatorname{Re}\ip{g}{Xw}=-\norm{\nabla w}^2-\kappa^2\norm{w}^2,\qquad
+ \norm{Xw}^2=\norm{x\cdot\nabla w}^2-\tfrac{d^2-1}{4}\norm{w}^2.
+\]
+Indeed the dilation term alone gives coefficients $d-2$ and $-d$
+for the gradient and mass terms in the first equality; add the constant
+term. For the second use $2\operatorname{Re}\ip{w}{x\cdot\nabla w}
+=-d\norm{w}^2$. Smooth approximation justifies both. Consequently
+\[
+ (\norm{\nabla w}-R\sqrt m)^2+\kappa^2\norm{w}^2\le R^2m .
+\]
+We have $\norm{\nabla w}\le2R\sqrt m$, $\kappa\norm w\le R\sqrt m$
+and $\norm{\Delta w}\le(1+\kappa R)\sqrt m$ by the equation. By the
+product rule for $u=e^{-\ii p x_1}w$,
+\[
+ \norm{\nabla u}\le(2+p/\kappa)R\sqrt m,\qquad
+ \norm{\Delta u}\le(1+\kappa R+4pR+p^2R/\kappa)\sqrt m .
+\]
+Finally $M=2J\partial_2-\partial_1$ and
+$\norm{\nabla\partial_2u}\le\norm{\Delta u}$ by Plancherel.
+Thus $\norm{Mu}\le C_R\sqrt m$. Combining gives \eqref{volume}.
+\end{proof}

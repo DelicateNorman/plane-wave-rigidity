@@ -1,0 +1,72 @@
+\clearpage
+\section{A rotation and a transverse derivative}
+
+Rotate coordinates so that $c=pe_1$, $p>0$, and write
+$\gamma=\kappa^2-p^2$. Let $\ip{f}{g}=\int_{\R^d}\overline f g\dd x$.
+Define
+\[
+ L=\Delta+2\ii p\partial_1+\gamma,\qquad
+ J=x_1\partial_2-x_2\partial_1,\qquad
+ M=J\partial_2+\partial_2J
+   =2x_1\partial_{22}-2x_2\partial_{12}-\partial_1 .
+\]
+
+\begin{lem}\label{comm}
+For every compactly supported $u\in H^2(\R^d;\C)$,
+\begin{equation}\label{im}
+ \operatorname{Im}\ip{Lu}{Mu}=-2p\norm{\partial_2 u}^2,\qquad
+ \int_{\R^d}Mu\dd x=0 .
+\end{equation}
+\end{lem}
+
+\begin{proof}
+First take smooth compact support. Both $L$ and $M$ are formally
+self-adjoint: $\ii\partial_1$ is symmetric, and $J,\partial_2$ are
+skew-adjoint by integration by parts. Also $[\Delta,J]=0$ and
+$[\partial_1,J]=\partial_2$, with $[A,B]=AB-BA$. Hence
+\[
+ [L,M]=4\ii p\,\partial_{22},\qquad
+ 2\ii\operatorname{Im}\ip{Lu}{Mu}
+ =\ip{u}{[L,M]u}=-4\ii p\norm{\partial_2u}^2 .
+\]
+Both outer differentiations in $J\partial_2+\partial_2J$ integrate to
+zero since the vector fields have zero divergence. Convolve $u$ with
+compact smooth approximate identities. All approximants have support
+in a fixed ball; $L$ and $M$ map convergence in $H^2$ there to convergence
+in $L^2$, also in $L^1$ on that ball. This proves \eqref{im} with no
+derivatives of $Lu$ required.
+\end{proof}
+
+\begin{cor}\label{source}
+If $Lu=\1_D$ for such a $u$ and $u=0$ a.e.\ off $D$, then $|D|=0$.
+\end{cor}
+
+\begin{proof}
+The first and second weak derivatives of $u$ vanish a.e.\ where $u=0$.
+Indeed a real Sobolev function has zero first derivatives a.e.\ on its
+zero set: restrict to almost every coordinate line and use absolute
+continuity, differentiability a.e.\ and accumulation of other zeros at
+almost every zero. Apply this to real and imaginary parts, then to
+each first derivative. Thus $\ip{Lu}{Mu}=\int_D Mu=\int_{\R^d}Mu=0$.
+By \eqref{im}, $\partial_2u=0$. As $u$ is square integrable it is zero
+(equivalently, its Fourier transform is supported on a null hyperplane).
+\end{proof}
+
+The sign is strict for every nonzero compactly supported $u$. The
+transverse direction is essential; in dimension one there is no such
+rotation. At $p=0$ the commutator vanishes.
+
+\paragraph{Frequency-space check.}
+For smooth compact support put $h(\xi)=\int e^{\ii x\cdot\xi}u(x)\dd x$
+and $\lambda=\gamma-|\xi|^2+2p\xi_1$. In frequency variables $J$ becomes
+$J_\xi=\xi_1\partial_{\xi_2}-\xi_2\partial_{\xi_1}$, while $M$ becomes
+$-\ii(2\xi_2 J_\xi+\xi_1)$. Thus the imaginary part on the left in
+\eqref{im}, multiplied by $(2\pi)^d$, is
+\[
+ -\int\lambda\, J_\xi(\xi_2|h|^2)\dd\xi
+   =\int (J_\xi\lambda)\,\xi_2 |h|^2\dd\xi
+   =-2p\int\xi_2^2|h|^2\dd\xi.
+\]
+Here $J_\xi$ differentiates only the linear part of the symbol, and the
+rapid decay permits integration by parts. This also checks the factor
+of two and the choice of transverse direction in \eqref{im}.

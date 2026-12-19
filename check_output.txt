@@ -1,0 +1,22 @@
+$ python3 -B identities.py
+3D differential commutator, phase conjugation and M expansion: exact
+bilinear transmission factor and interior test equation: exact
+stress/Rellich difference: 2(d-1)p^2(kappa^2-p^2) per volume; limits agree
+one-dimensional example: both Cauchy traces and interior PDE exact
+volume lower bound rescales by t^d
+
+$ python3 -B moments.py
+trial 1 direct imaginary part = -12131762176/93648555
+trial 2 direct imaginary part = -800325632/2675673
+trial 3 direct imaginary part = -18195808256/93648555
+trial 4 direct imaginary part = -622329856/3468465
+trial 5 direct imaginary part = -11220942848/93648555
+10 real dilation tests; 5 complex multiplier tests, all exact
+rejected: flip correction, half, longitudinal, no conjugation, omit correction, sign
+
+$ python3 -B cells.py
+3456 cyclic seam gates; 3 angular grids with skipped refinements
+15 length tests with 8 levels each; remaining tail summed exactly
+rejected: non-nested grid
+rejected: closed seam gates
+rejected: insufficient length

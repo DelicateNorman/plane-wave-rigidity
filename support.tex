@@ -1,0 +1,50 @@
+\clearpage
+\section{From Fourier zeros to a supported source solution}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+If $p\ge\kappa$, the entire function
+$t\mapsto F_D(c+\kappa(-e_1\cos t+e_2\sin t))$ vanishes on the real line
+by \eqref{sphere}. At $t=\ii\operatorname{arcosh}(p/\kappa)$ the argument
+of $F_D$ is purely imaginary, impossible since the integral is positive.
+Thus $\gamma>0$.
+
+Write $V=e^{\ii p x_1}$ and $g=V\1_D$. With the positive exponential
+Fourier convention, define
+\[
+ \widehat w(\xi)=\frac{\widehat g(\xi)}{\kappa^2-|\xi|^2}
+               =\frac{F_D(c+\xi)}{\kappa^2-|\xi|^2}.
+\]
+On the real sphere the numerator vanishes. Its bounded first derivatives
+give a bound by $C\,\big||\xi|-\kappa\big|$ nearby. The quotient is
+locally bounded up to a null set, and at large frequencies the multiplier
+decays quadratically. Plancherel gives $w\in H^2$ and
+$(\Delta+\kappa^2)w=g$.
+
+We detail the support step. On $\ext$, $w$ is analytic, since
+$e^{\kappa t}w(x)$ is harmonic in $(x,t)$ there. Outside a ball containing
+$\overline D$ take an angular coefficient $a(r)$ of $w$ in any spherical
+harmonic of degree $m$. By the polar Laplacian and the spherical eigenvalue
+$m(m+d-2)$, $b=r^{(d-1)/2}a$ satisfies
+\[
+ b''+\left(\kappa^2-\frac{\lambda}{r^2}\right)b=0,\qquad
+ \lambda=m(m+d-2)+(d-1)(d-3)/4 .
+\]
+Both $b,b'$ belong to $L^2(\dd r)$ on this ray by Cauchy--Schwarz and
+$w\in H^1$. For $E=|b'|^2+\kappa^2|b|^2$ we have
+$|E'|\le|\lambda| E/(\kappa r^2)$. A positive value would bound $E$
+away from zero to infinity, contradicting integrability. Completeness of
+spherical harmonics gives $w=0$ outside the ball, hence on $\ext$ by
+analytic continuation.
+
+In fact $w$ has a continuous representative in every dimension. To see this,
+write $T=(1-\Delta)^{-1}$. Iterating $w=(1+\kappa^2)Tw-Tg$ leaves a
+multiple of $T^Nw\in H^{2N}$, continuous for $2N>d/2$, and a finite sum
+of multiples of $T^j g$, $j\ge1$. The kernel of $T$ is the integral of
+the heat kernels against $e^{-t}\dd t$ for $t>0$, by Fourier transformation.
+It belongs to $L^1$, so convolution with $g\in L^\infty$ is continuous
+by translation continuity of the kernel. The same applies to its powers.
+
+Thus $u=V^{-1}w$ is compactly supported, zero on $\overline{\ext}$ and
+satisfies $Lu=V^{-1}(\Delta+\kappa^2)w=\1_D$. If $|\vac|=0$, this
+contradicts Corollary~\ref{source}.
+\end{proof}

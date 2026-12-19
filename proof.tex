@@ -1,0 +1,43 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,newtxtext,newtxmath}
+\usepackage[scaled=.93]{helvet}
+\usepackage[margin=1in,headheight=16pt]{geometry}
+\usepackage{xcolor,fancyhdr,microtype,graphicx}
+\definecolor{sea}{HTML}{00635E}
+\definecolor{ink}{HTML}{142F4B}
+\usepackage[colorlinks,urlcolor=sea,linkcolor=sea,citecolor=sea,
+pdftitle={A plane wave always scatters from a homogeneous inclusion with connected exterior and Lipschitz boundary},
+pdfauthor={Xinglang Zhang and Zhiqing Cui}]{hyperref}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\sffamily\small\color{sea}Plane waves and off-center Fourier zeros}
+\fancyhead[R]{\sffamily\small Zhang \& Cui}\fancyfoot[C]{\thepage}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{prop}[thm]{Proposition}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\B}{\mathbb B}
+\newcommand{\F}{\mathcal F}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Int}{\operatorname{int}}
+\newcommand{\1}{\mathbf 1}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\ext}{\mathcal O}
+\newcommand{\vac}{\mathcal V}
+\newcommand{\hull}{\mathcal H}
+\newcommand{\norm}[1]{\lVert #1\rVert_2}
+\begin{document}
+\input{statement}
+\input{rotation}
+\input{support}
+\input{scattering}
+\input{size}
+\input{independent}
+\input{comb}
+\input{seams}
+\input{references}
+\end{document}

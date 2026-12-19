@@ -1,0 +1,51 @@
+\clearpage
+\section{Comb cells and their paths}\label{topology}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{counter}]
+Subdivide each annulus into finitely many radial bands, and each band
+into $N$ equal angular sectors starting at angle zero. Use powers of two
+$N\ge4$ at least doubling from each band to the next, across annuli as well.
+Take radial thickness and angular width $h$ each at most half the required
+mesh, so cell diameters meet it. Each earlier midpoint angle is a grid edge
+now. In a cell $C$ with radii $a,b$ and left angle $\alpha$ use coordinates
+\[
+ t=(|x|^2-a^2)/(b^2-a^2),\qquad s=(\arg x-\alpha)/h .
+\]
+They give constant area density on $[0,1]^2$, disregarding the origin.
+Write $\tau=\delta/16$, $I_0=[\tau,1-\tau]$ and
+$w_C=1-|C|^{-1}\int_C f_{j-1}$. Thus $8\tau\le w_C\le1-8\tau$.
+
+Remove the following closed sets from the open disk:
+\begin{enumerate}
+\item In each cell, the teeth $[\tau,1]\times E_C$ in coordinates $(t,s)$,
+and the crossbar $\{1\}\times I_0$. Here $E_C\subset I_0$ is compact,
+nowhere dense, of length $\ell=w_C/(1-\tau)<1-2\tau$.
+\item From the midpoint of each crossbar, a radial line segment out to
+the unit circle. Within each later band it runs along a grid edge.
+\end{enumerate}
+For $E_C$ start with $I_0$ and at stage $n\ge1$ remove a central open gap
+from each surviving interval, leaving equal intervals of total length
+$\ell+(1-2\tau-\ell)2^{-n}$. Their intersection over stages works.
+Only the teeth cost area, exactly the fraction $w_C$.
+
+The obstacles are locally finite as a family of whole combs and segments
+inside the disk; each has empty interior. The remaining set $D_0$ is open,
+dense and contains a neighborhood of zero. Every void point can follow
+its tooth out to a crossbar, then follow its midpoint ray to the circle.
+Conversely, a material point above the lower seam of a band can move
+inwards to $0<t<\tau$, staying there if already below the teeth. At the
+outer seam a surviving point misses the whole crossbar. In the inner
+strip only the inherited rays remain. Each gap between consecutive rays
+contains a gap on the preceding outer seam: the rays mark exactly the
+centers of the disjoint crossbars and the isolated older rays there.
+Thus one can turn within the gap and pass inward, repeating to zero.
+Points on seams use the inner of the two bands. The first band has no
+inherited rays. This proves connectivity and, by connectedness of the
+complement in the sphere, simple connectivity.
+
+Finally $\|f_j-\1_{D_0}\|_1\le\pi(1-r_j^2)$ since earlier layers are fixed
+a.e. This preserves the exact transform zeros in the limit at each complex
+frequency. Take $D=R_* O D_0$ for an orthogonal $O$ with $O(pe_1)=c$.
+Its transform is $R_*^2 F_{D_0}(R_* O^\top z)$. The stated conclusions
+follow, since the closure is the closed disk and the teeth have positive area.
+\end{proof}
